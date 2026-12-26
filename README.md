@@ -19,7 +19,7 @@ Homebrew users can get the party started quickly:
 
 ```shell
 
-brew install --cask codeGROOVE-dev/homebrew-tap/reviewGOOSE
+brew install --cask codeGROOVE-dev/homebrew-tap/review-GOOSE
 gh auth status || gh auth login
 ```
 
